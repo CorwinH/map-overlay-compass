@@ -48,7 +48,7 @@ roads and the outline of every building around you. Clicks go straight through t
 
 ## Use
 
-- **The button on your minimap:** left-click for the settings, right-click to show or hide the map. Drag it
+- **The button on your minimap** <img src="minimap-button.png" alt="map button" width="28" height="28">: left-click for the settings, right-click to show or hide the map. Drag it
   to move it around the minimap.
 - `/csmap` opens the settings window.
 - Mouse over any mark on the map or the compass to see what it is. Tick "Square map" in the settings for a square map.
