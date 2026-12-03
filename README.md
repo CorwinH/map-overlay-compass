@@ -3,7 +3,8 @@
 A see-through, click-through map over the middle of your screen and a compass bar, by **ClanStop**. Outlines of hills,
 roads, water and buildings for all of Eastern Kingdoms and Kalimdor, Zephra's Isle, Darkspear Islands, Forever's new instances, the
 battlegrounds and the outdoor parts of dungeons and raids; quests (your focused quest in a colour you pick), your group, flight
-masters, banks, inns and trainers on the compass and the map; your target's role and distance. No other addons needed.
+masters, banks, inns and trainers on the compass and the map; your target's role and distance. No other addons needed,
+and it works with Questie, HandyNotes, TomTom and Polestar if you have them.
 
 ![Map Overlay & Compass](logo.png)
 
@@ -51,6 +52,8 @@ roads and the outline of every building around you. Clicks go straight through t
 - **The button on your minimap** <img src="minimap-button.png" alt="map button" width="28" height="28">: left-click for the settings, right-click to show or hide the map. Drag it
   to move it around the minimap.
 - `/csmap` opens the settings window.
+- Icons that HandyNotes, TomTom, Polestar and other addons put on the minimap show on the map too (outdoors
+  within about 233 yards of you, as far as the minimap sees). Untick "Other addons' icons" in the settings to hide them.
 - Mouse over any mark on the map or the compass to see what it is. Tick "Square map" in the settings for a square map.
 - `/csmap hud` shows or hides the map, or set a key: Options > Key Bindings > AddOns > ClanStop Map Overlay & Compass.
 - `/csmap help` lists every command.
